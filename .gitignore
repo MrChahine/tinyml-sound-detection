@@ -1,0 +1,12 @@
+# Dataset and training outputs
+ESC-50-master/
+new_dataset/
+export/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Arduino
+build/
